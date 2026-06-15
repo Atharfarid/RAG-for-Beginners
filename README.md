@@ -78,7 +78,7 @@ jupyter notebook 12_hybrid_search.ipynb
 ## 📋 Key Components
 
 ### Document Ingestion (`docs/` folder)
-Sample documents for testing RAG functionality:
+make a folder namely 'docs' and add all sample documents for testing RAG functionality:
 - Google.txt
 - Microsoft.txt
 - Nvidia.txt
